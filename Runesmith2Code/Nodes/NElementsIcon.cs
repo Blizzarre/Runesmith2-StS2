@@ -58,15 +58,6 @@ public partial class NElementsIcon : TextureRect
     {
         if (NCard!.Visibility != ModelVisibility.Visible || NCard.Model is not Runesmith2Card runesmithCard)
         {
-            for (var i = 0; i < 3; i++)
-            {
-                var label = _labels[i];
-                label.SetTextAutoSize(string.Empty);
-                var fontColor = GetFontColor(i);
-                label.AddThemeColorOverride(ThemeConstants.Label.FontColor, fontColor.Item1);
-                label.AddThemeColorOverride(ThemeConstants.Label.FontOutlineColor, fontColor.Item3);
-            }
-
             Visible = false;
             return;
         }

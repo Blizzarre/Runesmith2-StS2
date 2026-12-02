@@ -92,6 +92,14 @@ public static class CardModelExtension
             _justEnhanced = false;
             _justStasis = false;
         }
+        
+        public void AfterCloned()
+        {
+            _justEnhanced = false;
+            _justStasis = false;
+            EnhanceChanged = null;
+            StasisChanged = null;
+        }
 
         public event Action? EnhanceChanged;
         public event Action? StasisChanged;

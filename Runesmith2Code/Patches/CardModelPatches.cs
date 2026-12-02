@@ -19,7 +19,7 @@ internal class CardModelAfterClonedPatch
     [HarmonyPostfix]
     private static void Postfix(CardModel __instance)
     {
-        RunesmithField.Modifier[__instance]?.ClearFlags();
+        RunesmithField.Modifier[__instance]?.AfterCloned();
     }
 }
 
